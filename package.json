@@ -1,0 +1,46 @@
+{
+  "name": "web-cloner-mcp",
+  "version": "1.0.0",
+  "description": "WEB制作自動化 MCP Server for Claude Code - URL to full website clone with audit, security test & deploy",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "web-cloner",
+    "website-generator",
+    "playwright",
+    "vercel"
+  ],
+  "author": "refu15",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/refu15/web-cloner-mcp.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "cheerio": "^1.2.0",
+    "express": "^5.2.1",
+    "open": "^11.0.0",
+    "playwright": "^1.59.1",
+    "postcss": "^8.5.9"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

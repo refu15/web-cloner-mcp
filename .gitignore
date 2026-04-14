@@ -1,0 +1,8 @@
+node_modules/
+dist/
+output/
+*.map
+.env
+.env.*
+.vercel/
+.DS_Store
